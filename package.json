@@ -1,6 +1,7 @@
 {
   "name": "04-clean-ddd",
   "version": "1.0.0",
+  "type": "module",
   "main": "index.js",
   "scripts": {
     "test": "vitest run",
@@ -13,6 +14,7 @@
   "devDependencies": {
     "@types/node": "^24.2.0",
     "typescript": "^5.9.2",
+    "vite-tsconfig-paths": "^5.1.4",
     "vitest": "^3.2.4"
   },
   "dependencies": {
