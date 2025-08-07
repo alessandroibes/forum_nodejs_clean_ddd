@@ -12,7 +12,13 @@
     "@typescript-eslint/adjacent-overload-signatures": "off",
     "no-self-assign": "off",
     "no-useless-escape": "off",
-    "accessor-pairs": "off"
+    "accessor-pairs": "off",
+    "prettier/prettier": [
+      "error",
+      {
+        "endOfLine": "auto"
+      }
+    ]
   },
   "env": {
     "vitest-globals/env": true
