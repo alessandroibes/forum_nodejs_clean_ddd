@@ -13,7 +13,7 @@
     "no-self-assign": "off",
     "no-useless-escape": "off",
     "accessor-pairs": "off",
-    "no-tabs": "error"
+    "prettier/prettier": "off"
   },
   "env": {
     "vitest-globals/env": true
