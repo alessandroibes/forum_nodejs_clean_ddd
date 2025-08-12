@@ -1,8 +1,12 @@
-# DDD (Domain-Driven Design)
+# Fórum Node.js com DDD e Clean Architecture
+
+Este projeto foca nos fundamentos de Domain-Driven Desing (DDD) e Clean Architecture na construção de uma API REST para um fórum.
+
+## DDD (Domain-Driven Design)
 
 Design Dirigido a Domínio
 
-## Domínio
+### Domínio
 
 - Domínio
   - A área de conhecimento ou atividade relacionada ao problema que o software está resolvendo.
@@ -13,7 +17,7 @@ Design Dirigido a Domínio
   - Linguagem comum, clara e compartilhada entre todos os envolvidos no projeto (devs, domain experts, stakeholders).
   - Evita ambiguidades e garante entendimento entre as partes.
 
-## Conceitos do DDD
+### Conceitos do DDD
 
 - Agregados
 - Value Objects
