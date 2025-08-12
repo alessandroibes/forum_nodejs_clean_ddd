@@ -14,7 +14,8 @@
     "no-self-assign": "off",
     "no-useless-escape": "off",
     "accessor-pairs": "off",
-    "prettier/prettier": "off"
+    "prettier/prettier": "off",
+    "no-new": "off"
   },
   "env": {
     "vitest-globals/env": true
